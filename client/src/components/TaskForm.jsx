@@ -45,7 +45,7 @@ const TaskForm = ({existingTask = null, onSubmit}) => {
         const {name, value} = e.target
         setFormData((prev) => ({...prev, [name]: value}))
         //clear error on change
-        if(error[name]){
+        if(errors[name]){
             setErrors((prev) => ({...prev, [name] : ""}))
         }
     }
